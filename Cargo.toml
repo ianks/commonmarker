@@ -5,3 +5,7 @@
 [workspace]
 members = ["ext/commonmarker"]
 resolver = "2"
+
+[patch.'https://github.com/pboling/magnus']
+rb-sys = { git = "https://github.com/oxidize-rb/rb-sys", branch = "main" }
+rb-sys-env = { git = "https://github.com/oxidize-rb/rb-sys", branch = "main" }
